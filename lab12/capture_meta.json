@@ -1,0 +1,8 @@
+{
+  "audio_file": "recording.wav",
+  "alsa_device": "plughw:0,0",
+  "nominal_hz": 16000,
+  "audio_start_monotonic_s": 2097.257294,
+  "audio_end_monotonic_s": 2112.274372,
+  "elapsed_wall_s": 15.017078
+}
